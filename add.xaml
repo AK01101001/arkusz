@@ -1,0 +1,23 @@
+﻿<Window x:Class="arkusz.Add"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:arkusz"
+        mc:Ignorable="d"
+        Title="add" Height="450" Width="800">
+    <UniformGrid Columns="2">
+        <Label>Name</Label>
+        <TextBox x:Name="name"></TextBox>
+        <Label>Element</Label>
+        <ComboBox x:Name="Element" SelectedIndex="0"></ComboBox>
+        <Label>Class</Label>
+        <ComboBox x:Name="Class" SelectedIndex="0"></ComboBox>
+            <Label>HumanLike</Label>
+        <CheckBox x:Name="Check" IsThreeState="False"></CheckBox>
+        <Label>Time first spotted</Label>
+        <DatePicker x:Name="time"></DatePicker>
+        <Button x:Name="Cancel" IsCancel="True">Cancel</Button>
+        <Button x:Name="AddB" Click="Add_Click">Add</Button>
+    </UniformGrid>
+</Window>

@@ -1,0 +1,26 @@
+﻿<Window x:Class="arkusz.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:arkusz"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel>
+        <DataGrid x:Name="data" ItemsSource="{Binding creatures}">
+            
+            <!--<DataGrid.Columns>
+                <DataGridTextColumn Header="nazwa" Binding="{Binding Name}"></DataGridTextColumn>
+                <DataGridComboBoxColumn x:Name="elementC" Header="element" Binding="{Binding element}" ></DataGridComboBoxColumn>
+                <DataGridComboBoxColumn x:Name="classC" Header="class" Binding="{Binding CClass}"></DataGridComboBoxColumn>
+                <DataGridCheckBoxColumn Header="is humanlike" Binding="{Binding HumanLike}"></DataGridCheckBoxColumn>
+                <DataGridTextColumn Header="time first spotted" Binding="{Binding TimeSpotted , StringFormat=dd-MM-yyyy}"></DataGridTextColumn>
+                <DataGridTextColumn Header="days since discovered" Binding="{Binding TimeKnownDays}"></DataGridTextColumn>
+            </DataGrid.Columns>-->
+        </DataGrid>
+        <Button x:Name="Add" Click="Add_Click" >Add</Button>
+        <Button x:Name="Edit" Click="Edit_Click">Edit</Button>
+        <Button x:Name="Delete" Click="Delete_Click">Delete</Button>
+
+    </StackPanel>
+</Window>
